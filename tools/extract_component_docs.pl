@@ -303,7 +303,7 @@ sub parse_xml_docs {
     }
 
     # Extract INCLUDE directives
-    while ($content =~ /<INCLUDE\s+([^>]+)>/g) {
+    while ($content =~ /<INCLUDE\s+(.*?)\s*\/?\s*>/gs) {
         push @{$result->{includes}}, $1;
     }
 

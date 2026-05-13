@@ -136,17 +136,14 @@ sub do_xml_include {
     my ($xml_ref) = @_;
 
     my $includes = {};
-    while (${$xml_ref} =~ /(\<\s*INCLUDE \s*([^>]+)\s*[\/]*\>)/gs) {
-        my ($include_element_string, $atts_string) = ($1, $2);
+    while (${$xml_ref} =~ /(\<\s*INCLUDE\s+(.*?)\s*(\/?)\s*\>)/gs) {
+        my ($include_element_string, $atts_string, $slash) = ($1, $2, $3);
 
-        ## this is a lazy hack
-        $atts_string =~ s/\/$//;
-
-        unless ($include_element_string =~ /\/\>/) {
+        unless ($slash) {
             warn "WARNING: Malformed INCLUDE element in input XML.";
         }
 
-        my @att_strings = split(/\s+/, $atts_string);
+        my @att_strings = split(' ', $atts_string);
 
         my $atts = {};
         my $elem_atts = {};
