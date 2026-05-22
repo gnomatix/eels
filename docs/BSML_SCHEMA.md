@@ -9,7 +9,7 @@ BSML (Bioinformatic Sequence Markup Language) is an XML-based format developed a
 - **Developed:** TIGR/JCVI, early 2000s
 - **Purpose:** Unified representation of genomic data and analysis results
 - **Scope:** Sequences, features, alignments, analysis metadata
-- **Successor:** Replaced by formats like GFF3, but BSML's hierarchical model influenced modern standards
+- **Successor:** Replaced by formats like GFF3, but BSML's hierarchical model influenced current standards
 
 ## Core Design Principles
 
@@ -310,11 +310,11 @@ Feature at positions 2-5:
 - Tool-specific BSML dialects
 - Limited adoption outside TIGR/JCVI
 
-## Modern Equivalents
+## current Equivalents
 
-BSML concepts map to modern formats:
+BSML concepts map to current formats:
 
-| BSML Element | Modern Equivalent |
+| BSML Element | current Equivalent |
 |--------------|-------------------|
 | Sequence + Features | GFF3 + FASTA |
 | Seq-pair-alignment | BLAST XML, SAM/BAM |

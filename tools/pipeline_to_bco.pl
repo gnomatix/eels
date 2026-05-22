@@ -12,7 +12,26 @@ my $name = $data->{name} || basename($input, '.json');
 
 # Collect all components
 my @components;
-collect_components($data->{structure}, \@components);
+if ($data->{structure}) {
+    collect_components($data->{structure}, \@components);
+}
+if (!@components && $data->{components} && ref($data->{components}) eq 'ARRAY' && @{$data->{components}} > 0) {
+    for my $c (@{$data->{components}}) {
+        if (!ref($c)) {
+            push @components, $c;
+        } elsif (ref($c) eq 'HASH' && $c->{component}) {
+            push @components, $c->{component} . ($c->{token} ? "." . $c->{token} : "");
+        }
+    }
+}
+if (!@components && $data->{component_configs} && ref($data->{component_configs}) eq 'HASH') {
+    push @components, sort keys %{$data->{component_configs}};
+}
+# Final fallback to try extracting components from pipeline config sections
+if (!@components && $data->{pipeline_config} && ref($data->{pipeline_config}) eq 'HASH') {
+    my @fallback = grep { $_ ne 'global' && $_ ne 'global_user_config' } keys %{$data->{pipeline_config}};
+    push @components, sort @fallback;
+}
 
 # Build pipeline steps
 my @steps;
@@ -74,6 +93,9 @@ print to_json($bco, { utf8 => 1, pretty => 1, canonical => 1 });
 
 sub collect_components {
     my ($node, $list) = @_;
+    if (!ref($node)) {
+        return;
+    }
     if ($node->{type} && $node->{type} eq 'component') {
         push @$list, $node->{id};
         return;

@@ -21,7 +21,7 @@ Eels!
 Eels, eels, give it up now!
 Eels, eels, give it up now!
 
-I was obselete
+I was once
 I couldn't hear the beat
 Staggerin about on me old mans feet
 I had one foot in the grave
@@ -42,5 +42,5 @@ Findin an entrance where they can
 Eels up inside ya
 Findin an entrance where they can
 
-Elements of the past and the future combining to make something not quite as good as either...
+Elements of the past and the future combining to make something great...
 ```

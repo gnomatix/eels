@@ -130,7 +130,7 @@ Parse an existing Ergatis XML template and convert it to lite format inline.
 - Ergatis Lite → XML (for execution)
 - Ergatis XML → lite (for editing/composition)
 
-This allows mixing legacy XML templates with new lite syntax.
+This allows mixing original XML templates with new lite syntax.
 
 ### Remote Files & URI Handlers
 
@@ -141,7 +141,7 @@ This allows mixing legacy XML templates with new lite syntax.
 Automatically retrieve remote resources using URI handlers.
 
 **Extensible URI system:**
-- Any URI scheme supported (like modern OSes/browsers)
+- Any URI scheme supported (like current OSes/browsers)
 - Define custom protocol handlers
 - Built-in handlers: `ftp://`, `http://`, `https://`
 - Add your own: `s3://`, `gs://`, `hdfs://`, etc.

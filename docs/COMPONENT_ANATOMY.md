@@ -13,7 +13,7 @@ wait/
 ├── wait.xml          # Component template (instantiated into pipeline workflow)
 ├── wait.i1.xml       # Iterator 1 template (per-element processing)
 ├── wait.i2.xml       # Iterator 2 template (optional second iterator)
-└── wait.tmpl         # Legacy template (unused)
+└── wait.tmpl         # original template (unused)
 ```
 
 ## Configuration File: wait.config

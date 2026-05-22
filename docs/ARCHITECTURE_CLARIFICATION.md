@@ -170,7 +170,7 @@ To run a component you need:
 - Proven, stable execution
 
 **Ergatis:**
-- Modern web UI (AJAX, prototype.js)
+- current web UI (AJAX, prototype.js)
 - Better builder interface (drag-and-drop components)
 - Better monitoring (real-time pipeline status)
 - Ganglia integration (cluster resource monitoring)

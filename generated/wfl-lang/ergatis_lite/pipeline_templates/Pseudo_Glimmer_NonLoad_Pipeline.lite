@@ -1,2 +1,21 @@
 # Pseudo_Glimmer_NonLoad_Pipeline
-
+(
+    <RNAmmer.default>,
+    <clean_fasta.default>,
+    <create_pseudomolecules.default>,
+    <glimmer3.iter1>,
+    <glimmer3.iter2>,
+    <lipop.default>,
+    <p_func.default>,
+    <parse_evidence.ber_post>,
+    <parse_evidence.ber_pre>,
+    <pipeline_summary.default>,
+    <pmarks2bsml.default>,
+    <split_multifasta.default>,
+    <start_site_curation.default>,
+    <tRNAscan-SE.find_tRNA>,
+    <translate_sequence.final_polypeptides>,
+    <translate_sequence.translate>,
+    <translate_sequence.translate_new_models>,
+    <translate_sequence.translate_prediction>,
+)

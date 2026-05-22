@@ -6,7 +6,7 @@ Systematic extraction and preservation of institutional knowledge from the Ergat
 
 ## Objective
 
-Extract and preserve 20+ years of production genomics annotation knowledge encoded in Ergatis components, converters, and pipeline templates. Translate to modern structured formats (CWL, Nextflow, BioCompute Object, Ergatis Lite) and map tools to community registries (bio.tools, EDAM ontology).
+Extract and preserve 20+ years of production genomics annotation knowledge encoded in Ergatis components, converters, and pipeline templates. Translate to current structured formats (CWL, Nextflow, BioCompute Object, Ergatis Lite) and map tools to community registries (bio.tools, EDAM ontology).
 
 ## What is Ergatis?
 

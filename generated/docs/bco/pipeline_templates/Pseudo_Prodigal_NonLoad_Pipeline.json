@@ -5,13 +5,99 @@
          "pipeline",
          "bioinformatics"
       ],
-      "pipeline_steps" : []
+      "pipeline_steps" : [
+         {
+            "description" : "Ergatis component: RNAmmer default",
+            "name" : "RNAmmer default",
+            "step_number" : 1
+         },
+         {
+            "description" : "Ergatis component: clean_fasta default",
+            "name" : "clean_fasta default",
+            "step_number" : 2
+         },
+         {
+            "description" : "Ergatis component: create_pseudomolecules default",
+            "name" : "create_pseudomolecules default",
+            "step_number" : 3
+         },
+         {
+            "description" : "Ergatis component: lipop default",
+            "name" : "lipop default",
+            "step_number" : 4
+         },
+         {
+            "description" : "Ergatis component: p_func default",
+            "name" : "p_func default",
+            "step_number" : 5
+         },
+         {
+            "description" : "Ergatis component: parse_evidence ber_post",
+            "name" : "parse_evidence ber_post",
+            "step_number" : 6
+         },
+         {
+            "description" : "Ergatis component: parse_evidence ber_pre",
+            "name" : "parse_evidence ber_pre",
+            "step_number" : 7
+         },
+         {
+            "description" : "Ergatis component: pipeline_summary default",
+            "name" : "pipeline_summary default",
+            "step_number" : 8
+         },
+         {
+            "description" : "Ergatis component: pmarks2bsml default",
+            "name" : "pmarks2bsml default",
+            "step_number" : 9
+         },
+         {
+            "description" : "Ergatis component: prodigal default",
+            "name" : "prodigal default",
+            "step_number" : 10
+         },
+         {
+            "description" : "Ergatis component: split_multifasta default",
+            "name" : "split_multifasta default",
+            "step_number" : 11
+         },
+         {
+            "description" : "Ergatis component: start_site_curation default",
+            "name" : "start_site_curation default",
+            "step_number" : 12
+         },
+         {
+            "description" : "Ergatis component: tRNAscan-SE find_tRNA",
+            "name" : "tRNAscan-SE find_tRNA",
+            "step_number" : 13
+         },
+         {
+            "description" : "Ergatis component: translate_sequence final_polypeptides",
+            "name" : "translate_sequence final_polypeptides",
+            "step_number" : 14
+         },
+         {
+            "description" : "Ergatis component: translate_sequence translate",
+            "name" : "translate_sequence translate",
+            "step_number" : 15
+         },
+         {
+            "description" : "Ergatis component: translate_sequence translate_new_models",
+            "name" : "translate_sequence translate_new_models",
+            "step_number" : 16
+         },
+         {
+            "description" : "Ergatis component: translate_sequence translate_prediction",
+            "name" : "translate_sequence translate_prediction",
+            "step_number" : 17
+         }
+      ]
    },
    "error_domain" : {
       "algorithmic_error" : {},
       "empirical_error" : {}
    },
-   "etag" : "afdd004046191001d7d0072be75e7ee47f8c33fbba40088daeb7a9daa747dc97",
+   "etag" : "2c3e8163267a270a3e68db71c4e74f4f840f49e3872ccf567bd8c4228d003dd7",
    "execution_domain" : {
       "environment_variables" : {},
       "external_data_endpoints" : [],
@@ -23,7 +109,110 @@
          }
       ],
       "script_driver" : "Ergatis workflow engine",
-      "software_prerequisites" : []
+      "software_prerequisites" : [
+         {
+            "name" : "RNAmmer default",
+            "uri" : {
+               "uri" : "urn:eels:component:RNAmmer default"
+            }
+         },
+         {
+            "name" : "clean_fasta default",
+            "uri" : {
+               "uri" : "urn:eels:component:clean_fasta default"
+            }
+         },
+         {
+            "name" : "create_pseudomolecules default",
+            "uri" : {
+               "uri" : "urn:eels:component:create_pseudomolecules default"
+            }
+         },
+         {
+            "name" : "lipop default",
+            "uri" : {
+               "uri" : "urn:eels:component:lipop default"
+            }
+         },
+         {
+            "name" : "p_func default",
+            "uri" : {
+               "uri" : "urn:eels:component:p_func default"
+            }
+         },
+         {
+            "name" : "parse_evidence ber_post",
+            "uri" : {
+               "uri" : "urn:eels:component:parse_evidence ber_post"
+            }
+         },
+         {
+            "name" : "parse_evidence ber_pre",
+            "uri" : {
+               "uri" : "urn:eels:component:parse_evidence ber_pre"
+            }
+         },
+         {
+            "name" : "pipeline_summary default",
+            "uri" : {
+               "uri" : "urn:eels:component:pipeline_summary default"
+            }
+         },
+         {
+            "name" : "pmarks2bsml default",
+            "uri" : {
+               "uri" : "urn:eels:component:pmarks2bsml default"
+            }
+         },
+         {
+            "name" : "prodigal default",
+            "uri" : {
+               "uri" : "urn:eels:component:prodigal default"
+            }
+         },
+         {
+            "name" : "split_multifasta default",
+            "uri" : {
+               "uri" : "urn:eels:component:split_multifasta default"
+            }
+         },
+         {
+            "name" : "start_site_curation default",
+            "uri" : {
+               "uri" : "urn:eels:component:start_site_curation default"
+            }
+         },
+         {
+            "name" : "tRNAscan-SE find_tRNA",
+            "uri" : {
+               "uri" : "urn:eels:component:tRNAscan-SE find_tRNA"
+            }
+         },
+         {
+            "name" : "translate_sequence final_polypeptides",
+            "uri" : {
+               "uri" : "urn:eels:component:translate_sequence final_polypeptides"
+            }
+         },
+         {
+            "name" : "translate_sequence translate",
+            "uri" : {
+               "uri" : "urn:eels:component:translate_sequence translate"
+            }
+         },
+         {
+            "name" : "translate_sequence translate_new_models",
+            "uri" : {
+               "uri" : "urn:eels:component:translate_sequence translate_new_models"
+            }
+         },
+         {
+            "name" : "translate_sequence translate_prediction",
+            "uri" : {
+               "uri" : "urn:eels:component:translate_sequence translate_prediction"
+            }
+         }
+      ]
    },
    "io_domain" : {
       "input_subdomain" : [
@@ -61,7 +250,7 @@
    "spec_version" : "https://w3id.org/ieee/ieee-2791-schema/2791object.json",
    "usability_domain" : [
       "Ergatis pipeline template: Pseudo_Prodigal_NonLoad_Pipeline",
-      "Contains 0 component steps",
+      "Contains 17 component steps",
       "Extracted from ergatis-install/templates/pipelines/"
    ]
 }
